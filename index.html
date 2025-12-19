@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lutfi Portfolio</title>
 
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
     <!-- CSS External -->
     <link rel="stylesheet" href="css/style.css">
 
@@ -12,19 +14,25 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
 </head>
-<body>
+<body class="bg-yellow-100">
     <!-- Header Content -->
-    <header class="main-header m-[8px]">
+    <header class="main-header m-[8px] flex justify-between items-center relative">
 
         <!-- Logo Icon -->
         <div class="logo-icon"></div>
 
-        <nav class="flex items-center">
-            <a class="border rounded p-[8px]" href="#home">Home</a>
-            <a class="border rounded p-[8px]" href="#our-profile">Our Profile</a>
-            <a class="border rounded p-[8px]" href="#portfolio">Portfolio</a>
-            <a class="border rounded p-[8px]" href="#message-us">Message Us</a>
-        </nav>
+        <div class="flex flex-col items-end">
+            <div id="menu-icon" class="menu-icon">
+                <i class="ph ph-list"></i>
+            </div>
+
+            <nav id="menu-list" class="invis  flex items-center">
+                <a class="border rounded p-[8px]" href="#home">Home</a>
+                <a class="border rounded p-[8px]" href="#our-profile">Our Profile</a>
+                <a class="border rounded p-[8px]" href="#portfolio">Portfolio</a>
+                <a class="border rounded p-[8px]" href="#message-us">Message Us</a>
+            </nav>
+        </div>
 
     </header>
 
@@ -32,24 +40,82 @@
 
     <!-- Content Section -->
     <main>
-        <section id="home" class="main-content min-h-[500px] m-[8px]">
+        <section id="home" class="main-content min-h-[500px] m-[8px] flex flex-col justify-center 
+        bg-[url('https://img.freepik.com/free-vector/technology-banner-background-with-hexagonal-shapes-text-space_1017-22589.jpg?semt=ais_hybrid&w=740&q=80')] 
+        bg-cover bg-center rounded-xl px-8 text-white">
             <h1 class="text-3xl font-bold mb-[16px]">Hi <span id="welcome-speech"></span>, Welcome to my Portfolio</h1>
             <p>This is a simple portfolio website build using HTML, CSS, and Tailwind CSS.</p>
-            </section>
+        </section>
 
         <hr/>
 
-        <section id="our-profile" class="main-content min-h-[500px] m-[8px]">
+        <section id="our-profile" class="main-content min-h-[500px] m-[8px] flex flex-col justify-center 
+        bg-[url('https://img.freepik.com/free-vector/technology-banner-background-with-hexagonal-shapes-text-space_1017-22589.jpg?semt=ais_hybrid&w=740&q=80')] 
+        bg-cover bg-center rounded-xl px-8 text-white">
             <h1 class="text-3xl font-bold mb-[16px]">Our Profile</h1>
-            <p>This is a simple portfolio website build using HTML, CSS, and Tailwind CSS.</p>
-            </section>
+            <p>Hello! I am an aspiring Software Engineer with a passion for building functional and 
+                efficient digital solutions. Currently, I am on a dedicated journey to master modern 
+                technologies and software development best practices. For me, coding is more than just 
+                writing lines of text—it is the art of transforming complex problems into seamless user 
+                experiences.
+            </p><br>
+
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-xl font-bold">Vision</h3>
+                        <p class="mt-2">
+                            To become a professional Software Engineer capable of creating innovative 
+                            technology that delivers a positive impact and contributes to the growth 
+                            of the global digital ecosystem.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold">Mission</h3>
+                        <ul class="list-disc ml-5 mt-2 space-y-2">
+                            <li><strong>Continuous Learning:</strong> Constantly upgrading my technical skills by staying up-to-date with the latest industry standards and technologies.</li>
+                            <li><strong>Clean Code Commitment:</strong> Striving to write clean, maintainable, and efficient code in every project I build.</li>
+                            <li><strong>Problem Solving:</strong> Focusing on developing digital solutions that address real-world challenges and user needs.</li>
+                            <li><strong>Collaborative Growth:</strong> Engaging with the developer community to share knowledge and grow through collaborative projects.</li>
+                        </ul>
+                    </div>
+                </div>
+        </section>
 
         <hr/>
 
-        <section id="portfolio" class="main-content min-h-[500px] m-[8px]">
+        <section id="portfolio" class="main-content min-h-[500px] m-[8px] flex flex-col justify-center 
+        bg-[url('https://img.freepik.com/free-vector/technology-banner-background-with-hexagonal-shapes-text-space_1017-22589.jpg?semt=ais_hybrid&w=740&q=80')] 
+        bg-cover bg-center rounded-xl px-8 text-white">
             <h1 class="text-3xl font-bold mb-[16px]">Portfolio</h1>
-            <p>This is a simple portfolio website build using HTML, CSS, and Tailwind CSS.</p>
-            </section>
+            <h2 id="upcoming-projects">Upcoming Projects</h2>
+            <p>
+                At the moment, I am designing several ideas that I plan to develop in the future, including:
+            </p>
+
+            <ul class="list-disc ml-5 mt-2 space-y-2">
+                <li>
+                <h3>Simple E-Commerce Website</h3>
+                <p>An online shopping platform with cart, payment, and product management features.</p>
+                </li>
+                <li>
+                <h3>To-Do List App</h3>
+                <p>A productivity app with a minimalist design and reminder functionality.</p>
+                </li>
+                <li>
+                <h3>Interactive Portfolio</h3>
+                <p>An advanced version of this website with animations, dark mode, and API integration.</p>
+                </li>
+                <li>
+                <h3>Tech Blog</h3>
+                <p>A space to share articles about coding, design, and learning experiences.</p>
+                </li>
+            </ul>
+            <br>
+            <p>
+                This section will be continuously updated as my skills grow and new projects are completed. Stay tuned!
+            </p>
+        </section>
 
         <hr/>
 

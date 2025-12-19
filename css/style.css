@@ -12,3 +12,32 @@
     display: flex;
     justify-content: space-between;
 }
+
+.menu-icon{
+    font-size: 32px;
+    display: none;
+}
+
+@media only screen and (max-width : 768px) {
+    nav {
+        flex-wrap: wrap;
+        position:static ;
+        width: 100%;
+        top: 0;
+    }
+    
+    nav a {
+        flex-direction: column;
+        width: 100%;
+        margin-left: 10%;
+    }
+
+    .invis {
+        display: none;
+    }
+
+    .menu-icon{
+    display: flex;
+    align-items: center;
+    }
+}

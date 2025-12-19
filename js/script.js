@@ -1,5 +1,4 @@
-
-greetUser();
+// greetUser();
 
 // function to greet the user by name
 function greetUser() {
@@ -27,5 +26,11 @@ function validateForm() {
         alert("Thank you for your message, " + name + "!");
     }
     
-
 }
+
+const menuIcon = document.getElementById("menu-icon");
+const menuList = document.getElementById("menu-list");
+
+menuIcon.addEventListener("click", () => {
+    menuList.classList.toggle("invis");
+});
