@@ -1,0 +1,14 @@
+.logo-icon{
+    background-color: grey;
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    background-image: url(https://hybrid.co.id/wp-content/uploads/2019/06/3816aa13baa8e522f8e9bd18456b7db6_revou_logo-1024x538.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.main-header{
+    display: flex;
+    justify-content: space-between;
+}
