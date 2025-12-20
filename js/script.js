@@ -1,4 +1,4 @@
-// greetUser();
+greetUser();
 
 // function to greet the user by name
 function greetUser() {
